@@ -43,7 +43,8 @@
 ├── requirements-dev.txt            # 开发工具（sphinx-lint、ruff）
 ├── pyproject.toml                  # ruff 配置
 ├── .readthedocs.yaml               # Read the Docs 构建配置
-├── .github/workflows/ci.yml        # CI：构建 + 检查 + 定时链接检查
+├── .github/workflows/ci.yml        # CI：检查 + 构建 + 定时链接检查
+├── .github/workflows/docs.yml      # Docs：构建并部署 GitHub Pages
 ├── .pre-commit-config.yaml         # pre-commit 钩子配置
 ├── .editorconfig                   # 编辑器格式约定
 ├── .gitignore                      # 版本控制忽略规则

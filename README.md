@@ -4,6 +4,8 @@
 
 目标读者：具备一定开发经验、希望从更高层次理解软件开发的工程师、架构师与技术管理者。
 
+在线阅读：<https://noisystreet.github.io/philosophy_of_software_development/>
+
 ## 目录结构
 
 ```
