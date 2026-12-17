@@ -1,4 +1,4 @@
-# AGENTS.md — 软件开发中的哲学
+# AGENTS.md — 软件开发中的哲学原理
 
 ## 项目身份
 
@@ -13,7 +13,7 @@
 ## 目录结构
 
 ```
-软件开发中的哲学/
+软件开发中的哲学原理/
 ├── source/
 │   ├── conf.py                     # Sphinx 配置
 │   ├── index.rst                   # 根文档（toctree 入口）
@@ -67,7 +67,7 @@ python3 -m sphinx -b html -W --keep-going source _build/html  # 警告视为错�
 工作区导航站点相关命令（在 `/home/gzz/deepbooks` 执行）：
 
 ```bash
-python3 web/build_all.py --only 软件开发中的哲学
+python3 web/build_all.py --only 软件开发中的哲学原理
 python3 web/generate.py --check
 ```
 
@@ -82,6 +82,11 @@ pre-commit install                         # 安装提交前钩子
 
 ## 写作规范
 
+- **案例驱动**：哲学观点必须结合具体项目展开分析，尤其优先选用知名开源项目
+  （如 Linux、Git、PostgreSQL、Redis、Kubernetes、LLVM、Rust、PyTorch 等）的源码、
+  提交历史、RFC/设计文档或社区事件作为例证，避免只做抽象概念推演
+- 案例分析需写清项目与版本（或 commit）、涉及的文件/模块、设计背景、争议点与启示，
+  确保读者可追溯、可验证；对无法核实的内容不要当作事实陈述
 - 使用简体中文，术语首次出现时附英文原文，如：**软件本体论（Software Ontology）**
 - 中英文混排时，中文与 inline markup（`**加粗**`、`` `行内代码` ``、`:role:`）之间必须加空格
 - 中文标点使用全角，英文标点使用半角

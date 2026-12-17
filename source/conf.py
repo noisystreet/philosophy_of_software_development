@@ -1,11 +1,11 @@
-# 软件开发中的哲学 - Sphinx Configuration
+# 软件开发中的哲学原理 - Sphinx Configuration
 # =========================================
 
 from datetime import datetime
 
 # -- Project information -----------------------------------------------------
 
-project = '软件开发中的哲学'
+project = '软件开发中的哲学原理'
 author = 'noisystreet'
 copyright = f'{datetime.now().year}, {author}'
 
