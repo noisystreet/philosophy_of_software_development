@@ -92,6 +92,9 @@
 - W3C，`WebAssembly Core Specification 1.0 <https://www.w3.org/TR/wasm-core-1/>`_ 与 `WebAssembly Specifications <https://webassembly.org/specs/>`_
 - Open Container Initiative，`OCI Content Descriptors <https://github.com/opencontainers/image-spec/blob/main/descriptor.md>`_
 - Rust，`Understanding Ownership <https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html>`_ 与 `The Rust Edition Guide <https://doc.rust-lang.org/edition-guide/>`_
+- Rust，`The Rustonomicon <https://doc.rust-lang.org/nomicon/>`_、 `Behavior Considered Undefined <https://doc.rust-lang.org/reference/behavior-considered-undefined.html>`_ 与 `Announcing Rust 1.0 <https://blog.rust-lang.org/2015/05/15/Rust-1.0.html>`_
+- Cargo，`Features <https://doc.rust-lang.org/cargo/reference/features.html>`_ 与 `Feature Resolver <https://doc.rust-lang.org/cargo/reference/resolver.html>`_
+- Rust 项目，`RFC Repository <https://github.com/rust-lang/rfcs>`_、 `RustSec Advisory Database <https://rustsec.org/>`_、 `cargo-vet <https://mozilla.github.io/cargo-vet/>`_ 与 `Miri <https://github.com/rust-lang/miri>`_
 - Python，`PEP 1 – PEP Purpose and Guidelines <https://peps.python.org/pep-0001/>`_ 与 `PEP 484 – Type Hints <https://peps.python.org/pep-0484/>`_
 - Python，`What's New in Python 3.0 <https://docs.python.org/3/whatsnew/3.0.html>`_ 与 `Status of Python Versions <https://devguide.python.org/versions/>`_
 - seL4，`seL4 Verification <https://sel4.systems/Verification/>`_

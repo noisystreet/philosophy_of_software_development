@@ -28,6 +28,12 @@
    chapter_11_conclusion/index
 
 .. toctree::
+   :maxdepth: 2
+   :caption: 专题
+
+   topic_01_rust/index
+
+.. toctree::
    :maxdepth: 1
    :caption: 附录
 
