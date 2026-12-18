@@ -8,6 +8,7 @@
 
 ### Added
 
+- 编写第六章正文：以 Log4j、Python 2 到 3 迁移、CAP 权衡、etcd 空间配额、Linux BKL 与 Rust 所有权讨论唯物主义辩证法
 - 编写第五章正文：以 Git、PostgreSQL、Rust、敏捷宣言与 IETF 共识实践讨论科学方法、工程设计、有限理性与实践智慧
 - 编写第四章正文：以关系模型、Unix 文件描述符、Rust/Python 类型机制、seL4 与 CompCert 讨论抽象与形式化
 - 编写第三章正文：以 Brooks、Parnas、Linux 内核、PostgreSQL 与 SQLite 为例讨论本质/偶然复杂性与软件熵
