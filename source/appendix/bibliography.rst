@@ -21,6 +21,8 @@
 - David L. Parnas，*Software Aging*，ICSE 1994
 - Meir M. Lehman，*Programs, Life Cycles, and Laws of Software Evolution*，Proceedings of the IEEE 68(9)，1980
 - Hal Berenson 等，*A Critique of ANSI SQL Isolation Levels*，SIGMOD 1995，DOI: 10.1145/568271.223785
+- Andy Clark 与 David Chalmers，*The Extended Mind*，Analysis 58(1)，1998
+- Edwin Hutchins，*Cognition in the Wild*，MIT Press，1995
 
 技术哲学、伦理学与社会理论
 ==========================
@@ -58,6 +60,9 @@
 - Raymond Li 等，*StarCoder: May the Source Be with You!*，arXiv:2305.06161
 - Carlos E. Jimenez 等，*SWE-bench: Can Language Models Resolve Real-World GitHub Issues?*，arXiv:2310.06770
 - Hammond Pearce 等，*Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions*，IEEE S&P 2022，arXiv:2108.09293
+- John Yang 等，*SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering*，arXiv:2405.15793
+- Xingyao Wang 等，*OpenHands: An Open Platform for AI Software Developers as Generalist Agents*，arXiv:2407.16741
+- Oussama Ben Sghaier 等，*Don't Blame the Large Language Model: How Agent Harness Evolution Shapes Coding Agent Quality*，arXiv:2607.03691
 
 项目文档、标准与事故记录
 ========================
@@ -85,5 +90,8 @@
 - Apache Log4j，`Log4j Security <https://logging.apache.org/log4j/2.x/security.html>`_
 - Andres Freund，`backdoor in upstream xz/liblzma <https://www.openwall.com/lists/oss-security/2024/03/29/4>`_
 - curl，`Contribute to curl <https://curl.se/dev/contribute.html>`_
+- Anthropic，`Building effective agents <https://www.anthropic.com/engineering/building-effective-agents>`_，2024
+- Anthropic，`Effective context engineering for AI agents <https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents>`_，2025
+- Anthropic，`Effective harnesses for long-running agents <https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents>`_，2025
 - OpenTelemetry，`Observability Primer <https://opentelemetry.io/docs/concepts/observability-primer/>`_
 - Git，`What is Git? <https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F>`_
