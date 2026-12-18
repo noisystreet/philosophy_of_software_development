@@ -4,8 +4,86 @@
 参考书目
 ========
 
-待补充：按哲学经典、软件工程经典与相关论文分类整理。
+本页汇总全书各章“延伸阅读”中引用的主要文献、标准与项目文档，按主题分类，供读者追溯与延伸阅读。各章的案例分析在引用具体版本、提交或文档时，以正文给出的出处为准；网络文档的访问内容可能随项目演进发生变化。
 
-.. todo::
+哲学与科学哲学
+==============
 
-   补充推荐书目与延伸阅读链接。
+- 柏拉图：《理想国》（*The Republic*）
+- 亚里士多德：《尼各马可伦理学》（*Nicomachean Ethics*）
+- Karl R. Popper，*The Logic of Scientific Discovery*，Routledge，1959
+- Thomas S. Kuhn，*The Structure of Scientific Revolutions*，University of Chicago Press，1962
+- Michael Polanyi，*Personal Knowledge*，University of Chicago Press，1958
+- George E. P. Box，*Science and Statistics*，Journal of the American Statistical Association，1976
+- Herbert A. Simon，*The Sciences of the Artificial*，MIT Press，1969（第 3 版，1996）
+- Ken Thompson，*Reflections on Trusting Trust*，Communications of the ACM 27(8)，1984，DOI: 10.1145/358198.358210
+- David L. Parnas，*On the Criteria To Be Used in Decomposing Systems into Modules*，Communications of the ACM 15(12)，1972，DOI: 10.1145/361598.361623
+- David L. Parnas，*Software Aging*，ICSE 1994
+- Meir M. Lehman，*Programs, Life Cycles, and Laws of Software Evolution*，Proceedings of the IEEE 68(9)，1980
+- Hal Berenson 等，*A Critique of ANSI SQL Isolation Levels*，SIGMOD 1995，DOI: 10.1145/568271.223785
+
+技术哲学、伦理学与社会理论
+==========================
+
+- Langdon Winner，*Do Artifacts Have Politics?*，Daedalus，1980
+- Lawrence Lessig，*Code and Other Laws of Cyberspace*，Basic Books，1999
+- Hans Jonas，*The Imperative of Responsibility*，University of Chicago Press，1979
+- Helen Nissenbaum，*Privacy in Context*，Stanford University Press，2009
+- ACM，`Code of Ethics <https://www.acm.org/code-of-ethics>`_
+- Debian，`Debian Social Contract <https://www.debian.org/social_contract>`_
+- Open Source Initiative，`The Open Source AI Definition <https://opensource.org/ai/open-source-ai-definition>`_
+- Margaret Mitchell 等，*Model Cards for Model Reporting*，FAT* 2019，arXiv:1810.03993
+- Timnit Gebru 等，*Datasheets for Datasets*，Communications of the ACM 64(12)，2021，arXiv:1803.09010
+
+软件工程经典与论文
+==================
+
+- Frederick P. Brooks，*The Mythical Man-Month*，Addison-Wesley，1975
+- Fred Brooks，*No Silver Bullet: Essence and Accidents of Software Engineering*，IEEE Computer 20(4)，1987，DOI: 10.1109/MC.1987.1663532
+- E. F. Codd，*A Relational Model of Data for Large Shared Data Banks*，Communications of the ACM 13(6)，1970，DOI: 10.1145/362384.362685
+- Benjamin C. Pierce，*Types and Programming Languages*，MIT Press，2002
+- Ward Cunningham，*The WyCash Portfolio Management System*，OOPSLA 1992，参见 `The WyCash Portfolio Management System <https://c2.com/doc/oopsla92.html>`_
+- Martin Fowler，`Technical Debt Quadrant <https://martinfowler.com/bliki/TechnicalDebtQuadrant.html>`_，2009
+- Martin Fowler，`Strangler Fig Application <https://martinfowler.com/bliki/StranglerFigApplication.html>`_
+- Paul David，*Clio and the Economics of QWERTY*，American Economic Review，1985
+- Eric Brewer，*CAP Twelve Years Later: How the "Rules" Have Changed*，IEEE Computer，2012
+- Joel Spolsky，`The Law of Leaky Abstractions <https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/>`_
+- `Hyrum's Law <https://www.hyrumslaw.com/>`_
+- `Manifesto for Agile Software Development <https://agilemanifesto.org/>`_
+- Gerwin Klein 等，*seL4: Formal Verification of an OS Kernel*，SOSP 2009
+- Xavier Leroy，*Formal Verification of a Realistic Compiler*，Communications of the ACM 52(7)，2009
+- IETF，`RFC 7282: On Consensus and Humming in the IETF <https://www.rfc-editor.org/rfc/rfc7282.html>`_
+- IETF，`RFC 9114: HTTP/3 <https://www.rfc-editor.org/rfc/rfc9114.html>`_
+- Marjan Kocetkov 等，*The Stack: 3 TB of Permissively Licensed Source Code*，arXiv:2211.15533
+- Raymond Li 等，*StarCoder: May the Source Be with You!*，arXiv:2305.06161
+- Carlos E. Jimenez 等，*SWE-bench: Can Language Models Resolve Real-World GitHub Issues?*，arXiv:2310.06770
+- Hammond Pearce 等，*Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions*，IEEE S&P 2022，arXiv:2108.09293
+
+项目文档、标准与事故记录
+========================
+
+- GitLab，`Postmortem of Database Outage of January 31 <https://about.gitlab.com/2017/02/10/postmortem-of-database-outage-of-january-31/>`_
+- NIST NVD，`CVE-2014-0160 <https://nvd.nist.gov/vuln/detail/CVE-2014-0160>`_
+- PostgreSQL，`PostgreSQL 9.1 Release Notes <https://www.postgresql.org/docs/9.1/release-9-1.html>`_
+- PostgreSQL，`Routine Vacuuming <https://www.postgresql.org/docs/current/routine-vacuuming.html>`_
+- Linux 内核，`The Linux Kernel Driver Interface <https://docs.kernel.org/process/stable-api-nonsense.html>`_
+- Linux 内核，`Linux 2.6.39 <https://kernelnewbies.org/Linux_2.6.39>`_
+- SQLite，`How SQLite Is Tested <https://www.sqlite.org/testing.html>`_
+- Reproducible Builds，`Definition <https://reproducible-builds.org/docs/definition/>`_ 与 `History <https://reproducible-builds.org/docs/history/>`_
+- W3C，`WebAssembly Core Specification 1.0 <https://www.w3.org/TR/wasm-core-1/>`_ 与 `WebAssembly Specifications <https://webassembly.org/specs/>`_
+- Open Container Initiative，`OCI Content Descriptors <https://github.com/opencontainers/image-spec/blob/main/descriptor.md>`_
+- Rust，`Understanding Ownership <https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html>`_ 与 `The Rust Edition Guide <https://doc.rust-lang.org/edition-guide/>`_
+- Python，`PEP 1 – PEP Purpose and Guidelines <https://peps.python.org/pep-0001/>`_ 与 `PEP 484 – Type Hints <https://peps.python.org/pep-0484/>`_
+- Python，`What's New in Python 3.0 <https://docs.python.org/3/whatsnew/3.0.html>`_ 与 `Status of Python Versions <https://devguide.python.org/versions/>`_
+- seL4，`seL4 Verification <https://sel4.systems/Verification/>`_
+- CompCert，`CompCert <https://compcert.org/>`_
+- Git，`hash-function-transition <https://git-scm.com/docs/hash-function-transition>`_
+- Git，`git-bisect <https://git-scm.com/docs/git-bisect>`_
+- Git，`git-blame <https://git-scm.com/docs/git-blame>`_
+- Git，`Highlights from Git 2.29 <https://github.blog/2020-10-19-git-2-29-released/>`_
+- etcd，`Maintenance <https://etcd.io/docs/v3.5/op-guide/maintenance/>`_
+- Apache Log4j，`Log4j Security <https://logging.apache.org/log4j/2.x/security.html>`_
+- Andres Freund，`backdoor in upstream xz/liblzma <https://www.openwall.com/lists/oss-security/2024/03/29/4>`_
+- curl，`Contribute to curl <https://curl.se/dev/contribute.html>`_
+- OpenTelemetry，`Observability Primer <https://opentelemetry.io/docs/concepts/observability-primer/>`_
+- Git，`What is Git? <https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F>`_
