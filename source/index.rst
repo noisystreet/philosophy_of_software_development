@@ -20,7 +20,8 @@
    chapter_07_epistemology/index
    chapter_08_evolution/index
    chapter_09_ethics/index
-   chapter_10_conclusion/index
+   chapter_11_ai_era/index
+   chapter_12_conclusion/index
 
 .. toctree::
    :maxdepth: 1
