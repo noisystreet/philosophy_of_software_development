@@ -60,6 +60,8 @@
 - Xavier Leroy，*Formal Verification of a Realistic Compiler*，Communications of the ACM 52(7)，2009
 - IETF，`RFC 7282: On Consensus and Humming in the IETF <https://www.rfc-editor.org/rfc/rfc7282.html>`_
 - IETF，`RFC 9114: HTTP/3 <https://www.rfc-editor.org/rfc/rfc9114.html>`_
+- IETF，`RFC 8996: Deprecating TLS 1.0 and TLS 1.1 <https://www.rfc-editor.org/rfc/rfc8996.html>`_
+- Kubernetes，`Deprecation Policy <https://kubernetes.io/docs/reference/using-api/deprecation-policy/>`_
 - Marjan Kocetkov 等，*The Stack: 3 TB of Permissively Licensed Source Code*，arXiv:2211.15533
 - Raymond Li 等，*StarCoder: May the Source Be with You!*，arXiv:2305.06161
 - Carlos E. Jimenez 等，*SWE-bench: Can Language Models Resolve Real-World GitHub Issues?*，arXiv:2310.06770
