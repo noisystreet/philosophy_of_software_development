@@ -8,6 +8,7 @@
 
 ### Added
 
+- 编写第五章正文：以 Git、PostgreSQL、Rust、敏捷宣言与 IETF 共识实践讨论科学方法、工程设计、有限理性与实践智慧
 - 编写第四章正文：以关系模型、Unix 文件描述符、Rust/Python 类型机制、seL4 与 CompCert 讨论抽象与形式化
 - 编写第三章正文：以 Brooks、Parnas、Linux 内核、PostgreSQL 与 SQLite 为例讨论本质/偶然复杂性与软件熵
 - 编写第二章正文：从语法与语义、形式与质料、程序与进程的同一性讨论软件本体论
