@@ -17,6 +17,10 @@
 - Linda Wetzel，`The Type-Token Distinction <https://plato.stanford.edu/entries/types-tokens/>`_，Stanford Encyclopedia of Philosophy
 - Karl R. Popper，*The Logic of Scientific Discovery*，Routledge，1959
 - Thomas S. Kuhn，*The Structure of Scientific Revolutions*，University of Chicago Press，1962
+- Imre Lakatos，*Falsification and the Methodology of Scientific Research Programmes*，1970
+- Alan R. Hevner 等，*Design Science in Information Systems Research*，MIS Quarterly 28(1)，2004
+- Charles Goodhart，*Problems of Monetary Management: The U.K. Experience*，1975
+- Marilyn Strathern，*'Improving ratings': audit in the British University system*，European Review 5(3)，1997
 - Michael Polanyi，*Personal Knowledge*，University of Chicago Press，1958
 - George E. P. Box，*Science and Statistics*，Journal of the American Statistical Association，1976
 - Herbert A. Simon，*The Sciences of the Artificial*，MIT Press，1969（第 3 版，1996）
