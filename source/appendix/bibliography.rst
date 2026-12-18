@@ -38,6 +38,8 @@
 - Open Source Initiative，`The Open Source AI Definition <https://opensource.org/ai/open-source-ai-definition>`_
 - Margaret Mitchell 等，*Model Cards for Model Reporting*，FAT* 2019，arXiv:1810.03993
 - Timnit Gebru 等，*Datasheets for Datasets*，Communications of the ACM 64(12)，2021，arXiv:1803.09010
+- NIST，`AI Risk Management Framework <https://www.nist.gov/itl/ai-risk-management-framework>`_
+- 欧盟委员会，`AI Act <https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai>`_
 
 软件工程经典与论文
 ==================
