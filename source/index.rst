@@ -32,6 +32,7 @@
    :caption: 专题
 
    topic_01_rust/index
+   topic_02_tensorflow/index
 
 .. toctree::
    :maxdepth: 1

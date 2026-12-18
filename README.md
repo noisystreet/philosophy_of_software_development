@@ -25,6 +25,7 @@ source/
 ├── chapter_10_ai_era/           # 人工智能时代的软件开发
 ├── chapter_11_conclusion/       # 结语
 ├── topic_01_rust/               # 专题一：Rust 设计思想
+├── topic_02_tensorflow/         # 专题二：TensorFlow 的兴起与没落
 └── appendix/                    # 附录（参考书目、术语表入口）
 
 scripts/                         # RST / CJK 间距 / 术语 / 链接检查脚本

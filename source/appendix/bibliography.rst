@@ -95,6 +95,12 @@
 - Rust，`The Rustonomicon <https://doc.rust-lang.org/nomicon/>`_、 `Behavior Considered Undefined <https://doc.rust-lang.org/reference/behavior-considered-undefined.html>`_ 与 `Announcing Rust 1.0 <https://blog.rust-lang.org/2015/05/15/Rust-1.0.html>`_
 - Cargo，`Features <https://doc.rust-lang.org/cargo/reference/features.html>`_ 与 `Feature Resolver <https://doc.rust-lang.org/cargo/reference/resolver.html>`_
 - Rust 项目，`RFC Repository <https://github.com/rust-lang/rfcs>`_、 `RustSec Advisory Database <https://rustsec.org/>`_、 `cargo-vet <https://mozilla.github.io/cargo-vet/>`_ 与 `Miri <https://github.com/rust-lang/miri>`_
+- TensorFlow，`TensorFlow: smarter machine learning, for everyone <https://blog.google/innovation-and-ai/products/tensorflow-smarter-machine-learning-for/>`_
+- TensorFlow，OSDI 2016 论文：`TensorFlow: A System for Large-Scale Machine Learning <https://www.usenix.org/conference/osdi16/technical-sessions/presentation/abadi>`_
+- TensorFlow，`源码仓库 <https://github.com/tensorflow/tensorflow>`_、 `RELEASE.md <https://github.com/tensorflow/tensorflow/blob/master/RELEASE.md>`_、 `Eager execution <https://www.tensorflow.org/guide/eager>`_、 `tf.function <https://www.tensorflow.org/guide/function>`_ 与 `Security Policy <https://github.com/tensorflow/tensorflow/blob/master/SECURITY.md>`_
+- Keras，`Migrating Keras 2 code to multi-backend Keras 3 <https://keras.io/guides/migrating_to_keras_3/>`_
+- PyTorch，`PyTorch adds new tools and libraries, welcomes Preferred Networks to its community <https://pytorch.org/blog/pytorch-adds-new-tools-and-libraries-welcomes-preferred-networks-to-its-community/>`_
+- LiteRT，`LiteRT 源码仓库 <https://github.com/google-ai-edge/LiteRT>`_
 - Python，`PEP 1 – PEP Purpose and Guidelines <https://peps.python.org/pep-0001/>`_ 与 `PEP 484 – Type Hints <https://peps.python.org/pep-0484/>`_
 - Python，`What's New in Python 3.0 <https://docs.python.org/3/whatsnew/3.0.html>`_ 与 `Status of Python Versions <https://devguide.python.org/versions/>`_
 - seL4，`seL4 Verification <https://sel4.systems/Verification/>`_

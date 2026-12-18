@@ -65,6 +65,22 @@ def check_file(path: Path, max_width: int, hard_width: int) -> list[str]:
     return problems
 
 
+def ignored_directories(root: Path) -> set[str]:
+    ignore_file = root / ".gitignore"
+    if not ignore_file.is_file():
+        return set()
+    names: set[str] = set()
+    for line in ignore_file.read_text(encoding="utf-8").splitlines():
+        entry = line.strip()
+        if not entry or entry.startswith(("#", "!")):
+            continue
+        if entry.startswith("/"):
+            entry = entry[1:]
+        if entry.endswith("/"):
+            names.add(entry.rstrip("/"))
+    return names
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Check Markdown line widths.")
     parser.add_argument(
@@ -78,7 +94,10 @@ def main() -> int:
     args = parser.parse_args()
 
     root = Path.cwd()
-    files = args.files or sorted(path for path in root.rglob("*.md") if ".git" not in path.relative_to(root).parts)
+    skipped_parts = {".git"} | ignored_directories(root)
+    files = args.files or sorted(
+        path for path in root.rglob("*.md") if not skipped_parts.intersection(path.relative_to(root).parts)
+    )
     problems = [problem for path in files for problem in check_file(path, args.max_width, args.hard_width)]
     if problems:
         print("\n".join(problems), file=sys.stderr)
