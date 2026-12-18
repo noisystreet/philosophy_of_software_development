@@ -6,10 +6,14 @@
 
 .. toctree::
    :maxdepth: 2
-   :numbered:
-   :caption: 目录
+   :caption: 前言
 
    preface
+
+.. toctree::
+   :maxdepth: 2
+   :numbered:
+   :caption: 目录
 
    chapter_01_introduction/index
    chapter_02_ontology/index
