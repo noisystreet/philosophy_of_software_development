@@ -8,6 +8,7 @@
 
 ### Added
 
+- 编写第一章正文：以 GitLab 故障、Heartbleed 与 PostgreSQL 隔离级别为例介绍概念分析
 - 搭建 Sphinx 书籍项目骨架：前言、十章占位、附录与术语表
 - 新增唯物主义辩证法章节，并顺延后续章节编号
 - 新增 README、AGENTS、CONTRIBUTING、SECURITY 等协作文档
