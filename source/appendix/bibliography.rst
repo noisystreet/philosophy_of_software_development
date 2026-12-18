@@ -12,6 +12,8 @@
 - 柏拉图：《理想国》（*The Republic*）
 - 亚里士多德：《尼各马可伦理学》（*Nicomachean Ethics*）
 - W. V. O. Quine，*On What There Is*，The Review of Metaphysics 2(5)，1948
+- Ben Moseley、Peter Marks，*Out of the Tar Pit*，2006
+- W. Ross Ashby，*An Introduction to Cybernetics*，Chapman & Hall，1956
 - Linda Wetzel，`The Type-Token Distinction <https://plato.stanford.edu/entries/types-tokens/>`_，Stanford Encyclopedia of Philosophy
 - Karl R. Popper，*The Logic of Scientific Discovery*，Routledge，1959
 - Thomas S. Kuhn，*The Structure of Scientific Revolutions*，University of Chicago Press，1962
