@@ -22,6 +22,8 @@
 - Charles Goodhart，*Problems of Monetary Management: The U.K. Experience*，1975
 - Marilyn Strathern，*'Improving ratings': audit in the British University system*，European Review 5(3)，1997
 - Michael Polanyi，*Personal Knowledge*，University of Chicago Press，1958
+- Norwood Russell Hanson，*Patterns of Discovery*，Cambridge University Press，1958
+- Alvin Goldman，*Knowledge in a Social World*，Oxford University Press，1999
 - George E. P. Box，*Science and Statistics*，Journal of the American Statistical Association，1976
 - Herbert A. Simon，*The Sciences of the Artificial*，MIT Press，1969（第 3 版，1996）
 - Ken Thompson，*Reflections on Trusting Trust*，Communications of the ACM 27(8)，1984，DOI: 10.1145/358198.358210
