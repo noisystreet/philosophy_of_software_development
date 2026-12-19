@@ -82,6 +82,10 @@ Smalltalk 与 Simula 在目标上的差异：Simula 更像一种用于建模的�
 （Model-View-Controller）模式、界面框架与“活对象”思想，影响了后来的 Objective-C、
 Ruby、Python 乃至许多 GUI 框架。
 
+.. sidebar:: 旁注：Dynabook 与 Kay 的“面向对象”
+
+   Alan Kay 在 1960 年代末设想了一种面向儿童的便携个人计算机 Dynabook，并撰写了《A Personal Computer for Children of All Ages》（1972）。Smalltalk 的环境与“一切皆对象”的设计，很大程度上是为了让普通用户能在屏幕上直接构造、修改和分享自己的系统。Kay 后来多次澄清，他创造“面向对象”一词时想的是对象之间的消息传递与晚期绑定，而不是 C++ 式的类层次。理解这段背景，就能明白为什么 Smalltalk 传统更强调“对象能做什么”，而不只是“对象属于哪个类”。
+
 1.4 两条谱系的合流
 ------------------
 
@@ -366,6 +370,10 @@ Java 8 引入 lambda 表达式之后，同一个接口可以写成方法引用�
 这段代码的变化说明：模式抽象的核心是“把可替换行为作为参数传入”，而语言特性可以改变
 表达这一抽象所需的语法成本。模式没有消失，但它从类图上的名字变成了函数式接口与高阶
 函数。
+
+.. sidebar:: 旁注：模式会被语言“吃掉”吗
+
+   Peter Norvig 在 1996 年的报告 *Design Patterns in Dynamic Languages* 中比较了 GoF 的 23 个模式，认为其中不少在 Lisp 或 Dylan 等语言里可以用更简单的函数或宏表达，并由此提出“设计模式可能是语言能力不足的信号”。这一观点影响深远，但并未否定模式本身：Java 8 的 lambda 削弱了 Strategy 的样板，Python 的装饰器改变了 Decorator 的写法，Rust 的枚举与 trait 也重塑了 State、Visitor 等模式。模式常被语言吸收，剩下的则继续作为交流设计决策的词汇。
 
 五、语言演化：模式的迁移与消解
 ==============================
