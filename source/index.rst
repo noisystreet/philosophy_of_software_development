@@ -33,6 +33,7 @@
 
    topic_01_rust/index
    topic_02_tensorflow/index
+   topic_03_oop_patterns/index
 
 .. toctree::
    :maxdepth: 1

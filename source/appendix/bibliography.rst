@@ -77,6 +77,17 @@
 - John Yang 等，*SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering*，arXiv:2405.15793
 - Xingyao Wang 等，*OpenHands: An Open Platform for AI Software Developers as Generalist Agents*，arXiv:2407.16741
 - Oussama Ben Sghaier 等，*Don't Blame the Large Language Model: How Agent Harness Evolution Shapes Coding Agent Quality*，arXiv:2607.03691
+- Erich Gamma、Richard Helm、Ralph Johnson、John Vlissides，*Design Patterns: Elements of Reusable Object-Oriented Software*，Addison-Wesley，1994
+- Christopher Alexander 等，*A Pattern Language: Towns, Buildings, Construction*，Oxford University Press，1977
+- Christopher Alexander，*The Timeless Way of Building*，Oxford University Press，1979
+- Kent Beck、Ward Cunningham，*Using Pattern Languages for Object-Oriented Programs*，OOPSLA 1987
+- Alan Kay，*The Early History of Smalltalk*，HOPL-II，1993
+- Barbara Liskov、Jeannette Wing，*A Behavioral Notion of Subtyping*，ACM TOPLAS，1994
+- Peter Norvig，`Design Patterns in Dynamic Languages <https://norvig.com/design-patterns/>`_，1996
+- Robert C. Martin，*Design Principles and Design Patterns*，2000
+- Martin Fowler，`Inversion of Control Containers and the Dependency Injection pattern <https://martinfowler.com/articles/injection.html>`_，2004
+- Joshua Bloch，*Effective Java*，第 3 版，Addison-Wesley，2018
+- Mads Torgersen，*The Expression Problem Revisited: Four Ways to Cook It*，ECOOP 2004
 
 项目文档、标准与事故记录
 ========================
